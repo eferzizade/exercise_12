@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\C#\Bomb\Bomb\bin\Debug\net8.0-windows\Bomb.exe
+C:\Users\user\Desktop\C#\Bomb\Bomb\bin\Debug\net8.0-windows\Bomb.deps.json
+C:\Users\user\Desktop\C#\Bomb\Bomb\bin\Debug\net8.0-windows\Bomb.runtimeconfig.json
+C:\Users\user\Desktop\C#\Bomb\Bomb\bin\Debug\net8.0-windows\Bomb.dll
+C:\Users\user\Desktop\C#\Bomb\Bomb\bin\Debug\net8.0-windows\Bomb.pdb
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.Form1.resources
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.Properties.Resources.resources
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.csproj.GenerateResource.cache
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.AssemblyInfo.cs
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.dll
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\refint\Bomb.dll
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.pdb
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\Bomb.genruntimeconfig.cache
+C:\Users\user\Desktop\C#\Bomb\Bomb\obj\Debug\net8.0-windows\ref\Bomb.dll
